@@ -1,0 +1,80 @@
+{
+  "part_number": 7,
+  "id": "part_07",
+  "title": "Chautha Musafir",
+  "summary": "Darwaza khulta hai aur kohre se nikalta hai Raghav—jo khud ko Coach B2 ka passenger batata hai. Par Meera ek aisi cheez pakad leti hai jo sab badal deti hai.",
+  "intro_sfx": ["door_creak"],
+  "outro_sfx": ["thunder", "heartbeat"],
+  "ambient_beds": [
+    {"name": "rain", "volume": 0.20},
+    {"name": "wind", "volume": 0.18},
+    {"name": "tension_pulse", "volume": 0.24}
+  ],
+  "lines": [
+    {
+      "id": "line_001",
+      "character": "narrator",
+      "sfx_before": "door_creak",
+      "tts_text": "दरवाज़ा धीरे से अंदर की ओर खुला। बाहर के घने कोहरे से निकलकर एक लंबा आदमी अंदर आया... वही आदमी जो कोच बी-टू की तेईस नंबर बर्थ पर बैठा था।",
+      "display_text": "Kohre se nikal kar ek lamba aadmi aaya—Coach B2, berth 23 wala!",
+      "pause_after_ms": 650
+    },
+    {
+      "id": "line_002",
+      "character": "raghav",
+      "tts_text": "सॉरी टू इंटरप्ट। लाउडस्पीकर पर मेरा नाम भी सुना मैंने। क्या हो रहा है यहाँ? ट्रेन इतनी देर से क्यों खड़ी है?",
+      "display_text": "Sorry to interrupt. Loudspeaker par mera naam bhi suna. Kya ho raha hai yahan?",
+      "pause_after_ms": 600
+    },
+    {
+      "id": "line_003",
+      "character": "aarav",
+      "tts_text": "अरे... आप तो राघव हो ना? थैंक गॉड कोई और भी जागा! हम लोग तो डर ही गए थे!",
+      "display_text": "Arey aap Raghav ho na? Thank God koi aur bhi jaaga!",
+      "pause_after_ms": 500
+    },
+    {
+      "id": "line_004",
+      "character": "meera",
+      "tts_text": "एक मिनट, आरव! दूर रहो उससे। इसके कोट को ध्यान से देखो!",
+      "display_text": "Ek minute Aarav! Door raho usse. Iske coat ko dhyan se dekho!",
+      "pause_after_ms": 600
+    },
+    {
+      "id": "line_005",
+      "character": "aarav",
+      "tts_text": "अरे... बाहर इतनी मूसलाधार बारिश हो रही है... और इसका कोट बिल्कुल सूखा है! एक भी बूँद नहीं है!",
+      "display_text": "Bahar itni baarish hai... aur iska coat bilkul sookha hai!",
+      "pause_after_ms": 650
+    },
+    {
+      "id": "line_006",
+      "character": "meera",
+      "tts_text": "और इसके हाथ में देखो! वो पीतल का टिकट पंच... बिल्कुल वही उन्नीस सौ अट्ठानवे वाले स्टेशन का निशान है उसपर!",
+      "display_text": "Aur iske haath mein dekho! Woh 1998 wala peetal ka ticket punch!",
+      "pause_after_ms": 650
+    },
+    {
+      "id": "line_007",
+      "character": "station_master",
+      "tts_text": "अट्ठाईस साल... अट्ठाईस साल बाद आए हो राघव। आज फिर भाग जाओगे... या इस बार मेरा साथ दोगे?",
+      "display_text": "28 saal baad aaye ho Raghav. Aaj phir bhaagoge... ya is baar mera saath doge?",
+      "pause_after_ms": 900
+    },
+    {
+      "id": "line_008",
+      "character": "raghav",
+      "tts_text": "मैं भागा नहीं था, मास्टर जी। मैं तो उस रात खुद आगे भागकर पुलिया देखने गया था... और पानी मुझे बहा ले गया। लेकिन आज... आज मैं अपनी ग़लती ठीक करने वापस आया हूँ!",
+      "display_text": "Main bhaaga nahi tha Master ji. Aaj main apni galti theek karne wapas aaya hoon!",
+      "pause_after_ms": 850
+    },
+    {
+      "id": "line_009",
+      "character": "narrator",
+      "sfx_before": "thunder",
+      "tts_text": "बाहर अचानक आसमान नीली बिजली से फट पड़ा। क्योंकि असल ख़तरा अभी तक... उनके ठीक आगे इंतज़ार कर रहा था।",
+      "display_text": "Asal khatra abhi tak unke theek aage intezar kar raha tha.",
+      "pause_after_ms": 1000
+    }
+  ]
+}

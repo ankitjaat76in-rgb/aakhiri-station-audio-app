@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Aakhiri Station</string>
+    <string name="notification_channel_name">Audio Story Playback</string>
+    <string name="notification_channel_description">Lock-screen and background playback controls for audio dramas</string>
+</resources>

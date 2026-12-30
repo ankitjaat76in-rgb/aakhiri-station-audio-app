@@ -1,0 +1,87 @@
+{
+  "part_number": 3,
+  "id": "part_03",
+  "title": "Ajeeb Naam",
+  "summary": "Sunsaan station ka purana loudspeaker achanak chalta hai—aur seedha Aarav aur Meera ke poore naam pukaar kar 10 minute ka ultimatum deta hai.",
+  "intro_sfx": ["pa_chime"],
+  "outro_sfx": ["heartbeat", "station_bell"],
+  "ambient_beds": [
+    {"name": "rain", "volume": 0.24},
+    {"name": "wind", "volume": 0.20},
+    {"name": "tension_pulse", "volume": 0.20}
+  ],
+  "lines": [
+    {
+      "id": "line_001",
+      "character": "narrator",
+      "tts_text": "लोहे के जंग लगे लाउडस्पीकर से अचानक एक तीखी सीटी जैसी खरखराहट उठी... और फिर एक ऐसी आवाज़ गूँजी, जिसने आरव की धड़कन रोक दी।",
+      "display_text": "Jung lage loudspeaker se ek kharkharahat uthi... aur ek thandi aawaz goonji.",
+      "pause_after_ms": 650
+    },
+    {
+      "id": "line_002",
+      "character": "announcement",
+      "sfx_before": "pa_chime",
+      "tts_text": "कृपया ध्यान दें। यात्री आरव शर्मा, और मीरा नायर... कोच बी-टू, बर्थ इक्कीस और बाईस।",
+      "display_text": "Kripya dhyan dein. Yatri Aarav Sharma aur Meera Nair... Coach B2, berth 21 aur 22.",
+      "pause_after_ms": 800
+    },
+    {
+      "id": "line_003",
+      "character": "aarav",
+      "tts_text": "क्या?! ये... ये मेरा पूरा नाम कैसे जानती है? मीरा! इसने मेरा सरनेम तक लिया! चलो वापस ट्रेन में भागो!",
+      "display_text": "Kya?! Yeh mera poora naam kaise jaanti hai? Meera, bhaago train mein!",
+      "pause_after_ms": 500
+    },
+    {
+      "id": "line_004",
+      "character": "meera",
+      "tts_text": "रुक आरव! पूरा सुनो! वो कुछ और कह रही है!",
+      "display_text": "Ruk Aarav! Poora suno! Woh kuch aur keh rahi hai!",
+      "pause_after_ms": 450
+    },
+    {
+      "id": "line_005",
+      "character": "announcement",
+      "tts_text": "आपकी ट्रेन ठीक दस मिनट बाद... यानी दो बजकर पंद्रह मिनट पर प्रस्थान करेगी। और यात्री राघव देशमुख... बर्थ तेईस... कृपा करके स्टेशन मास्टर के कमरे में आ जाएँ।",
+      "display_text": "Aapki train theek das minute baad, 2:15 par niklegi. Yatri Raghav Deshmukh, berth 23...",
+      "pause_after_ms": 950
+    },
+    {
+      "id": "line_006",
+      "character": "aarav",
+      "tts_text": "राघव देशमुख? वो... वो तो वही चुपचाप आदमी है ना जो हमारे सामने वाली सीट पर सो रहा था?",
+      "display_text": "Raghav Deshmukh? Woh to humare samne wali seat par so raha tha!",
+      "pause_after_ms": 550
+    },
+    {
+      "id": "line_007",
+      "character": "meera",
+      "tts_text": "दिमाग लगाओ आरव। कोई भी स्टेशन मास्टर सिर्फ़ तब नाम जानता है, जब उसके पास कोच का रिजर्वेशन चार्ट हो। लेकिन यहाँ... यहाँ तो दस मिनट की उलटी गिनती शुरू हो चुकी है!",
+      "display_text": "Socho Aarav. Station Master naam sirf chart se jaan sakta hai... par yahan countdown shuru ho gaya!",
+      "pause_after_ms": 600
+    },
+    {
+      "id": "line_008",
+      "character": "narrator",
+      "tts_text": "तभी प्लेटफॉर्म के अंत में मौजूद एक पुराने लकड़ी के कमरे की खिड़की में लालटेन की रोशनी हल्के से हिली।",
+      "display_text": "Tabhi purane lakdi ke kamre ki khidki mein lalten ki roshni hili.",
+      "pause_after_ms": 650
+    },
+    {
+      "id": "line_009",
+      "character": "meera",
+      "tts_text": "वो रहा स्टेशन मास्टर का कमरा। अगर हमें सच जानना है, तो सिर्फ़ हमारे पास नौ मिनट हैं। चल मेरे साथ।",
+      "display_text": "Woh raha kamra. Sach janne ke liye sirf nau minute hain. Chal mere saath.",
+      "pause_after_ms": 550
+    },
+    {
+      "id": "line_010",
+      "character": "narrator",
+      "sfx_before": "heartbeat",
+      "tts_text": "आरव का दिल तेज़ी से धड़क रहा था। लेकिन उसे पता नहीं था... उस दरवाज़े के पीछे उनका नाम पहले से लिखा हुआ था।",
+      "display_text": "Darwaze ke peeche unka naam pehle se likha hua tha.",
+      "pause_after_ms": 1000
+    }
+  ]
+}

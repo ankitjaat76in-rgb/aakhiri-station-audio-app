@@ -1,0 +1,89 @@
+{
+  "part_number": 9,
+  "id": "part_09",
+  "title": "Aakhiri Ghanti",
+  "summary": "Aakhiri bell bajti hai! Aarav, Meera aur Raghav baarish mein bhaag kar bhaari lever kheenchte hain—aur train chalne se pehle coach ki taraf daud lagate hain!",
+  "intro_sfx": ["station_bell"],
+  "outro_sfx": ["train_chug", "bridge_collapse"],
+  "ambient_beds": [
+    {"name": "rain", "volume": 0.30},
+    {"name": "tension_pulse", "volume": 0.30}
+  ],
+  "lines": [
+    {
+      "id": "line_001",
+      "character": "announcement",
+      "sfx_before": "pa_chime",
+      "tts_text": "अंतिम चेतावनी। एक्सप्रेस बारह नौ शून्य चार... अब प्रस्थान के लिए तैयार है। कृपया तुरंत अपनी सीट पर लौट आएँ।",
+      "display_text": "Antim chetavni. Express 12904 prasthan ke liye taiyar hai.",
+      "pause_after_ms": 600
+    },
+    {
+      "id": "line_002",
+      "character": "narrator",
+      "sfx_before": "footsteps",
+      "tts_text": "तीनों कीचड़ और तेज़ बारिश को चीरते हुए प्लेटफॉर्म के आख़िरी छोर तक दौड़े। सामने था जंग खाया भारी लोहे का लीवर बॉक्स!",
+      "display_text": "Teeno baarish cheerte hue jung khaaye lever box tak daude!",
+      "pause_after_ms": 500
+    },
+    {
+      "id": "line_003",
+      "character": "aarav",
+      "tts_text": "चाबी लग गई! ताला खुला! चलो, अब इसको पूरा खींचना है—एक, दो, तीन... ज़ोर लगाओ!",
+      "display_text": "Chabi lag gayi! Ek, do, teen... zor lagao!",
+      "pause_after_ms": 450
+    },
+    {
+      "id": "line_004",
+      "character": "meera",
+      "tts_text": "अटक रहा है! जंग बहुत भारी है! राघव, थोड़ा और नीचे से धक्का दो!",
+      "display_text": "Atak raha hai! Raghav, thoda aur neeche se dhakka do!",
+      "pause_after_ms": 450
+    },
+    {
+      "id": "line_005",
+      "character": "raghav",
+      "sfx_after": "signal_lever",
+      "tts_text": "आर्ह्... अबकी बार टूटे तो टूट जाए... खींचो!",
+      "display_text": "Abki baar toote to toot jaaye... kheecho!",
+      "pause_after_ms": 750
+    },
+    {
+      "id": "line_006",
+      "character": "narrator",
+      "tts_text": "एक भारी खट की आवाज़ के साथ... आगे की पटरियाँ दाईं ओर, सुरक्षित लूप लाइन की तरफ़ खिसक गईं।",
+      "display_text": "Ek bhaari KHAT ke saath patariyan surakshit loop line par khisak gayin!",
+      "pause_after_ms": 550
+    },
+    {
+      "id": "line_007",
+      "character": "aarav",
+      "sfx_before": "train_horn",
+      "tts_text": "हो गया! लेकिन ट्रेन चल पड़ी है मीरा! भागो! कोच बी-टू का दरवाज़ा अभी खुला है!",
+      "display_text": "Ho gaya! Train chal padi hai Meera! Bhaago!",
+      "pause_after_ms": 450
+    },
+    {
+      "id": "line_008",
+      "character": "meera",
+      "tts_text": "आरव, हाथ पकड़ो! राघव, जल्दी आओ! रुक क्यों गए?",
+      "display_text": "Aarav haath pakdo! Raghav jaldi aao! Ruk kyun gaye?",
+      "pause_after_ms": 500
+    },
+    {
+      "id": "line_009",
+      "character": "raghav",
+      "tts_text": "मेरा सफ़र यहीं तक था मीरा। जाओ... ज़िंदा रहो। और मास्टर जी को अलविदा कह देना!",
+      "display_text": "Mera safar yahin tak tha Meera. Jao... zinda raho!",
+      "pause_after_ms": 750
+    },
+    {
+      "id": "line_010",
+      "character": "narrator",
+      "sfx_before": "bridge_collapse",
+      "tts_text": "जैसे ही आरव और मीरा चलती ट्रेन में कूदे... पीछे अंधेरे में से एक भयानक गड़गड़ाहट उठी—पूरी अंधेरी पुलिया नदी में समा चुकी थी!",
+      "display_text": "Peeche se bhayanak garaj uthi—poori Andheri Puliya nadi mein sama chuki thi!",
+      "pause_after_ms": 1100
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "part_number": 2,
+  "id": "part_02",
+  "title": "Khali Platform",
+  "summary": "Aarav aur Meera coach se utar kar bheege, veeran platform par kadam rakhte hain—jahan har taraf ajeeb khamoshi aur geeli mitti ki khushboo hai.",
+  "intro_sfx": ["door_creak"],
+  "outro_sfx": ["footsteps", "thunder"],
+  "ambient_beds": [
+    {"name": "rain", "volume": 0.28},
+    {"name": "wind", "volume": 0.22},
+    {"name": "suspense_drone", "volume": 0.18}
+  ],
+  "lines": [
+    {
+      "id": "line_001",
+      "character": "narrator",
+      "sfx_before": "footsteps",
+      "tts_text": "कोच बी-टू का भारी लोहे का दरवाज़ा खुला। ठंडी हवा का एक तेज़ झोंका सीधे आरव और मीरा के चेहरे से टकराया।",
+      "display_text": "Coach B2 ka darwaza khula. Thandi hawa ka jhonka chehre se takraya.",
+      "pause_after_ms": 600
+    },
+    {
+      "id": "line_002",
+      "character": "aarav",
+      "tts_text": "उफ्फ़... कितनी ठंड है यहाँ! और बारिश देखो, रुकने का नाम नहीं ले रही। पक्का हमको बाहर निकलना चाहिए?",
+      "display_text": "Uff... kitni thand hai yahan! Pakka humein bahar nikalna chahiye?",
+      "pause_after_ms": 500
+    },
+    {
+      "id": "line_003",
+      "character": "meera",
+      "tts_text": "डरो मत आरव। बस पाँच कदम आगे जाकर गार्ड या किसी स्टाफ़ को ढूँढते हैं। पता तो चले ट्रेन कितनी देर रुकेगी।",
+      "display_text": "Daro mat Aarav. Bas aage jaakar guard ya staff ko dhoondhte hain.",
+      "pause_after_ms": 550
+    },
+    {
+      "id": "line_004",
+      "character": "narrator",
+      "sfx_before": "footsteps",
+      "tts_text": "उनके जूते भीगी हुई कंकरीली ज़मीन पर चरमरा रहे थे। पूरे प्लेटफॉर्म पर सिर्फ़ एक पीला लैंप फड़फड़ा रहा था। कोई चायवाला नहीं। कोई कुली नहीं। कोई साया नहीं।",
+      "display_text": "Poore platform par sirf ek peela lamp fadphada raha tha. Bilkul veeran.",
+      "pause_after_ms": 700
+    },
+    {
+      "id": "line_005",
+      "character": "aarav",
+      "tts_text": "मीरा... पीछे मुड़कर देखो। ट्रेन की बत्तियाँ इतनी धीमी क्यों लग रही हैं? और कोई भी खिड़की खुली नहीं है!",
+      "display_text": "Meera... peeche dekho. Train ki battiyan itni dheemi kyun lag rahi hain?",
+      "pause_after_ms": 600
+    },
+    {
+      "id": "line_006",
+      "character": "meera",
+      "tts_text": "शायद पावर कम हो गई हो। सुनो ना... वो बेंच पर देखो। कोई लालटेन जल रही है अभी-अभी की!",
+      "display_text": "Suno na... woh bench par dekho. Koi lalten abhi-abhi jal rahi hai!",
+      "pause_after_ms": 600
+    },
+    {
+      "id": "line_007",
+      "character": "aarav",
+      "tts_text": "मतलब... हम यहाँ अकेले नहीं हैं? रुको... आवाज दो ना किसी को।",
+      "display_text": "Matlab hum akele nahi hain? Ruko... aawaz do kisi ko.",
+      "pause_after_ms": 500
+    },
+    {
+      "id": "line_008",
+      "character": "meera",
+      "tts_text": "हैलो? कोई है? स्टेशन मास्टर जी? हमारी ट्रेन यहाँ क्यों रुकी है?",
+      "display_text": "Hello? Koi hai? Station Master ji? Humari train kyun ruki hai?",
+      "pause_after_ms": 950
+    },
+    {
+      "id": "line_009",
+      "character": "narrator",
+      "sfx_before": "thunder",
+      "tts_text": "जवाब में सिर्फ़ बिजली की गड़गड़ाहट लौटी। लेकिन तभी... प्लेटफॉर्म के दूसरे कोने से, ठीक उनकी तरफ़ आते हुए भीगे जूतों की आवाज़ सुनाई दी।",
+      "display_text": "Jawab mein bijli ki garaj lauti... aur phir kisi ke geelay jooton ki aahat!",
+      "pause_after_ms": 800
+    },
+    {
+      "id": "line_010",
+      "character": "aarav",
+      "tts_text": "मीरा... वो कौन है कोहरे में? सुनो... ऊपर लाउडस्पीकर भी ऑन हो रहा है!",
+      "display_text": "Meera... woh kaun hai kohre mein? Upar loudspeaker on ho raha hai!",
+      "pause_after_ms": 1000
+    }
+  ]
+}

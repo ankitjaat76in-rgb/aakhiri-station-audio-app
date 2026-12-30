@@ -1,0 +1,89 @@
+{
+  "part_number": 1,
+  "id": "part_01",
+  "title": "Gumnaam Signal",
+  "summary": "Raat ke 2 bajkar 5 minute par, bhaari baarish mein chal rahi express train achanak ek aise station par rukti hai jo kisi map par nahi hai.",
+  "intro_sfx": ["train_chug"],
+  "outro_sfx": ["thunder", "station_bell"],
+  "ambient_beds": [
+    {"name": "rain", "volume": 0.25},
+    {"name": "train_chug", "volume": 0.22, "fade_out_at": 16.0},
+    {"name": "suspense_drone", "volume": 0.16, "fade_in_at": 14.0}
+  ],
+  "lines": [
+    {
+      "id": "line_001",
+      "character": "narrator",
+      "sfx_before": "train_horn",
+      "tts_text": "रात के ठीक दो बजकर पाँच मिनट। बाहर मूसलाधार बारिश हो रही थी। एक्सप्रेस ट्रेन अपनी पूरी रफ़्तार से अंधेरे जंगल को चीर रही थी।",
+      "display_text": "Raat ke theek do bajkar paanch minute. Bahar musladhar baarish ho rahi thi.",
+      "pause_after_ms": 650
+    },
+    {
+      "id": "line_002",
+      "character": "narrator",
+      "sfx_after": "train_halt",
+      "tts_text": "और फिर... अचानक... बिना किसी अलार्म के, पूरी ट्रेन एक ख़ौफ़नाक चीख़ के साथ झटका खाकर रुक गई।",
+      "display_text": "Aur phir... achanak... bina kisi alarm ke, poori train jhatka khakar ruk gayi.",
+      "pause_after_ms": 900
+    },
+    {
+      "id": "line_003",
+      "character": "aarav",
+      "tts_text": "अरे यार! क्या हुआ? इतनी जोर से ब्रेक क्यों मारा? मेरा सिर खिड़की से टकराने वाला था!",
+      "display_text": "Arey yaar! Kya hua? Itni zor se brake kyun mara?",
+      "pause_after_ms": 500
+    },
+    {
+      "id": "line_004",
+      "character": "meera",
+      "tts_text": "रिलैक्स आरव। कोई चेन पुलिंग नहीं हुई... देखो, बाहर लाल Signal जल रहा है। लेकिन यहाँ कोई स्टेशन होना ही नहीं चाहिए।",
+      "display_text": "Relax Aarav. Koi chain pulling nahi hui... bahar laal signal jal raha hai.",
+      "pause_after_ms": 600
+    },
+    {
+      "id": "line_005",
+      "character": "aarav",
+      "tts_text": "रुको, मैं Maps पर चेक करता हूँ। अरे... Network कहाँ गया? एक भी bar नहीं है! और Google Maps पर तो ये पूरा रास्ता सिर्फ़ जंगल दिखा रहा है!",
+      "display_text": "Ruko, Maps check karta hoon... arey network kahan gaya? Yeh sirf jungle dikha raha hai!",
+      "pause_after_ms": 550
+    },
+    {
+      "id": "line_006",
+      "character": "meera",
+      "tts_text": "मेरा फ़ोन भी dead सिग्नल पर है। और एक सेकंड... खिड़की से बाहर देखो। वो पीली बत्ती... वो कोई स्टेशन है!",
+      "display_text": "Mera phone bhi dead hai. Khidki ke bahar dekho... woh peeli batti koi station hai!",
+      "pause_after_ms": 750
+    },
+    {
+      "id": "line_007",
+      "character": "narrator",
+      "sfx_before": "wind",
+      "tts_text": "खिड़की के धुँधले शीशे के उस पार एक पुराना, वीरान प्लेटफॉर्म दिख रहा था। लेकिन साइनबोर्ड पर शहर का नाम नहीं था। बस एक अजीब सी लाइन लिखी थी...",
+      "display_text": "Signboard par shehar ka naam nahi tha. Bas ek ajeeb si line likhi thi...",
+      "pause_after_ms": 800
+    },
+    {
+      "id": "line_008",
+      "character": "aarav",
+      "tts_text": "मीरा... वो बोर्ड पढ़ो। आख़िरी स्टेशन? ये कैसा नाम है यार? कुछ तो गड़बड़ है!",
+      "display_text": "Meera... woh board padho. 'Aakhiri Station'? Kuch to gadbad hai!",
+      "pause_after_ms": 700
+    },
+    {
+      "id": "line_009",
+      "character": "meera",
+      "tts_text": "बाकी डिब्बों में कोई जाग भी नहीं रहा। पूरा कोच अजीब तरह से ख़ामोश है। चलो, दरवाज़े तक चलकर देखते हैं।",
+      "display_text": "Poora coach khamosh hai. Chalo, darwaze tak chalkar dekhte hain.",
+      "pause_after_ms": 600
+    },
+    {
+      "id": "line_010",
+      "character": "narrator",
+      "sfx_before": "station_bell",
+      "tts_text": "तभी अंधेरी रात को चीरती हुई एक भारी, पीतल की घंटी बजी... जैसे यह स्टेशन, बहुत सालों से इन्हीं दोनों का इंतज़ार कर रहा था।",
+      "display_text": "Tabhi peetal ki ghanti baji... jaise yeh station saalon se inka intezar kar raha tha.",
+      "pause_after_ms": 1100
+    }
+  ]
+}

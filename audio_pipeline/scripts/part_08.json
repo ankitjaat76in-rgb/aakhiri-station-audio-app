@@ -1,0 +1,72 @@
+{
+  "part_number": 8,
+  "id": "part_08",
+  "title": "Andheri Puliya",
+  "summary": "Band station ka asli sach khulta hai: 4 km aage Andheri Puliya phir se tooti hui hai, aur 2:15 AM ka automatic signal khulte hi train neeche gir jaayegi!",
+  "intro_sfx": ["thunder"],
+  "outro_sfx": ["signal_lever", "train_horn"],
+  "ambient_beds": [
+    {"name": "rain", "volume": 0.28},
+    {"name": "wind", "volume": 0.20},
+    {"name": "tension_pulse", "volume": 0.28}
+  ],
+  "lines": [
+    {
+      "id": "line_001",
+      "character": "meera",
+      "tts_text": "मतलब... आप दोनों... ये स्टेशन... सब लोग सच में उन नौ सौ यात्रियों को बचाने के लिए यहाँ हैं?",
+      "display_text": "Matlab aap dono... sab un 900 yatriyon ko bachane ke liye yahan hain?",
+      "pause_after_ms": 600
+    },
+    {
+      "id": "line_002",
+      "character": "raghav",
+      "tts_text": "हाँ मीरा। बाहर सुनो! वो जो गड़गड़ाहट है ना, वो सिर्फ़ बादलों की नहीं है। आगे अंधेरी पुलिया पर पहाड़ खिसक रहा है!",
+      "display_text": "Aage Andheri Puliya par pahaad khisak raha hai!",
+      "pause_after_ms": 650
+    },
+    {
+      "id": "line_003",
+      "character": "aarav",
+      "tts_text": "तो फिर ट्रेन के ड्राइवर को बोलो ना! गाड़ी पीछे ले लो!",
+      "display_text": "To phir driver ko bolo! Gaadi peeche le lo!",
+      "pause_after_ms": 450
+    },
+    {
+      "id": "line_004",
+      "character": "station_master",
+      "tts_text": "तूफ़ान में सारे केबल टूट चुके हैं बेटा। इंजन का ऑटो-सिग्नल दस मिनट में ख़ुद हरा हो जाएगा। और जब होगा... तो ट्रेन सीधा टूटी पुलिया पर जाएगी!",
+      "display_text": "Saare cable toot chuke hain. Auto-signal green hote hi train tooti puliya par jaayegi!",
+      "pause_after_ms": 800
+    },
+    {
+      "id": "line_005",
+      "character": "raghav",
+      "tts_text": "एक ही रास्ता है। प्लेटफॉर्म के आख़िर में वो मैनुअल डायवर्ज़न लीवर। उसे खींचकर ट्रेन को पुरानी लूप लाइन पर मोड़ना होगा!",
+      "display_text": "Ek hi raasta hai—manual diversion lever kheench kar train ko loop line par modna!",
+      "pause_after_ms": 650
+    },
+    {
+      "id": "line_006",
+      "character": "meera",
+      "tts_text": "मैं और आरव चलेंगे तुम्हारे साथ! वो लीवर बहुत भारी होगा, अकेले नहीं खिंचेगा। दिखाओ रास्ता!",
+      "display_text": "Main aur Aarav chalenge! Akela nahi khinchega. Dikhao raasta!",
+      "pause_after_ms": 550
+    },
+    {
+      "id": "line_007",
+      "character": "station_master",
+      "tts_text": "ये लो... पीतल की सिग्नल चाबी। आरव, ताला खोलना... मीरा, लालटेन ऊपर रखना। और राघव... इस बार पूरा ज़ोर लगा देना!",
+      "display_text": "Yeh lo peetal ki signal chabi. Is baar poora zor laga dena!",
+      "pause_after_ms": 750
+    },
+    {
+      "id": "line_008",
+      "character": "narrator",
+      "sfx_before": "train_horn",
+      "tts_text": "तभी दूर इंजन ने दो लंबी सीटियाँ मारीं। लाल सिग्नल... अब झपक कर हरा होने ही वाला था।",
+      "display_text": "Tabhi engine ne do lambi seetiyan maari. Signal green hone wala tha!",
+      "pause_after_ms": 900
+    }
+  ]
+}

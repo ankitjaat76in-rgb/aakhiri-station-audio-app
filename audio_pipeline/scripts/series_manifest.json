@@ -1,0 +1,838 @@
+{
+  "series_id": "demo_1_aakhiri_station",
+  "title": "Demo 1: Aakhiri Station",
+  "hindi_title": "आख़िरी स्टेशन",
+  "genre": "Mystery & Suspense",
+  "language": "Hindi / Hinglish",
+  "rating": 4.9,
+  "listeners": "12K",
+  "tags": [
+    "Indian Audio Drama",
+    "Multi-Voice Cast",
+    "Real SFX"
+  ],
+  "description": "An overnight express train halts at an abandoned station missing from every map. With only 10 minutes before departure at 2:15 AM, Aarav and Meera must uncover why the mysterious station master knows their names—before Andheri Puliya claims another train.",
+  "total_duration_ms": 1429128,
+  "characters": {
+    "narrator": {
+      "display_name": "Narrator",
+      "label": "Narrator (Male)",
+      "role": "Deep, calm, suspenseful storyteller",
+      "color": "#59C3C3"
+    },
+    "aarav": {
+      "display_name": "Aarav",
+      "label": "Aarav (Male)",
+      "role": "Young, curious, slightly nervous passenger",
+      "color": "#FF8C66"
+    },
+    "meera": {
+      "display_name": "Meera",
+      "label": "Meera (Female)",
+      "role": "Sharp, brave, calm under pressure",
+      "color": "#E5A4CB"
+    },
+    "station_master": {
+      "display_name": "Station Master",
+      "label": "Station Master (Old Male)",
+      "role": "Raspy, eerie, slow-paced mystery figure",
+      "color": "#F6B93B"
+    },
+    "announcement": {
+      "display_name": "Announcement",
+      "label": "PA Announcement (Eerie Female)",
+      "role": "Echoing Indian railway loudspeaker voice",
+      "color": "#9B8AF0"
+    },
+    "raghav": {
+      "display_name": "Raghav",
+      "label": "Raghav (Co-Passenger)",
+      "role": "Mysterious fourth passenger from Coach B2",
+      "color": "#74B9FF"
+    }
+  },
+  "episodes": [
+    {
+      "id": "part_01",
+      "part_number": 1,
+      "title": "Gumnaam Signal",
+      "summary": "Raat ke 2 bajkar 5 minute par, bhaari baarish mein chal rahi express train achanak ek aise station par rukti hai jo kisi map par nahi hai.",
+      "asset_path": "audio/part_01.mp3",
+      "duration_ms": 185016,
+      "characters": [
+        "narrator",
+        "aarav",
+        "meera"
+      ],
+      "waveform": [
+        0.756,
+        0.804,
+        0.79,
+        0.78,
+        1.0,
+        0.768,
+        0.684,
+        0.727,
+        0.52,
+        0.737,
+        0.43,
+        0.341,
+        0.6,
+        0.576,
+        0.575,
+        0.561,
+        0.581,
+        0.573,
+        0.6,
+        0.692,
+        0.551,
+        0.493,
+        0.47,
+        0.383,
+        0.198,
+        0.214,
+        0.209,
+        0.241,
+        0.544,
+        0.58,
+        0.63,
+        0.593,
+        0.5,
+        0.398,
+        0.571,
+        0.575,
+        0.494,
+        0.278,
+        0.557,
+        0.5,
+        0.448,
+        0.276,
+        0.297,
+        0.207
+      ],
+      "preview_lines": [
+        {
+          "character": "narrator",
+          "text": "Raat ke theek do bajkar paanch minute. Bahar musladhar baarish ho rahi thi."
+        },
+        {
+          "character": "narrator",
+          "text": "Aur phir... achanak... bina kisi alarm ke, poori train jhatka khakar ruk gayi."
+        },
+        {
+          "character": "aarav",
+          "text": "Arey yaar! Kya hua? Itni zor se brake kyun mara?"
+        },
+        {
+          "character": "meera",
+          "text": "Relax Aarav. Koi chain pulling nahi hui... bahar laal signal jal raha hai."
+        }
+      ]
+    },
+    {
+      "id": "part_02",
+      "part_number": 2,
+      "title": "Khali Platform",
+      "summary": "Aarav aur Meera coach se utar kar bheege, veeran platform par kadam rakhte hain—jahan har taraf ajeeb khamoshi aur geeli mitti ki khushboo hai.",
+      "asset_path": "audio/part_02.mp3",
+      "duration_ms": 137760,
+      "characters": [
+        "narrator",
+        "aarav",
+        "meera"
+      ],
+      "waveform": [
+        0.93,
+        0.996,
+        0.784,
+        1.0,
+        0.733,
+        0.753,
+        0.737,
+        0.795,
+        0.682,
+        0.66,
+        0.648,
+        0.751,
+        0.194,
+        0.862,
+        0.596,
+        0.638,
+        0.726,
+        0.736,
+        0.686,
+        0.834,
+        0.836,
+        0.734,
+        0.548,
+        0.685,
+        0.527,
+        0.76,
+        0.714,
+        0.64,
+        0.617,
+        0.68,
+        0.68,
+        0.582,
+        0.43,
+        0.665,
+        0.741,
+        0.835,
+        0.816,
+        0.651,
+        0.687,
+        0.67,
+        0.794,
+        0.254,
+        0.441,
+        0.26
+      ],
+      "preview_lines": [
+        {
+          "character": "narrator",
+          "text": "Coach B2 ka darwaza khula. Thandi hawa ka jhonka chehre se takraya."
+        },
+        {
+          "character": "aarav",
+          "text": "Uff... kitni thand hai yahan! Pakka humein bahar nikalna chahiye?"
+        },
+        {
+          "character": "meera",
+          "text": "Daro mat Aarav. Bas aage jaakar guard ya staff ko dhoondhte hain."
+        },
+        {
+          "character": "narrator",
+          "text": "Poore platform par sirf ek peela lamp fadphada raha tha. Bilkul veeran."
+        }
+      ]
+    },
+    {
+      "id": "part_03",
+      "part_number": 3,
+      "title": "Ajeeb Naam",
+      "summary": "Sunsaan station ka purana loudspeaker achanak chalta hai—aur seedha Aarav aur Meera ke poore naam pukaar kar 10 minute ka ultimatum deta hai.",
+      "asset_path": "audio/part_03.mp3",
+      "duration_ms": 141384,
+      "characters": [
+        "narrator",
+        "announcement",
+        "aarav",
+        "meera"
+      ],
+      "waveform": [
+        0.747,
+        1.0,
+        0.684,
+        0.881,
+        0.682,
+        0.382,
+        0.632,
+        0.688,
+        0.525,
+        0.424,
+        0.625,
+        0.709,
+        0.759,
+        0.744,
+        0.718,
+        0.612,
+        0.693,
+        0.673,
+        0.562,
+        0.604,
+        0.538,
+        0.567,
+        0.611,
+        0.603,
+        0.684,
+        0.635,
+        0.69,
+        0.745,
+        0.551,
+        0.766,
+        0.601,
+        0.846,
+        0.782,
+        0.641,
+        0.682,
+        0.718,
+        0.451,
+        0.725,
+        0.728,
+        0.664,
+        0.788,
+        0.475,
+        0.452,
+        0.201
+      ],
+      "preview_lines": [
+        {
+          "character": "narrator",
+          "text": "Jung lage loudspeaker se ek kharkharahat uthi... aur ek thandi aawaz goonji."
+        },
+        {
+          "character": "announcement",
+          "text": "Kripya dhyan dein. Yatri Aarav Sharma aur Meera Nair... Coach B2, berth 21 aur 22."
+        },
+        {
+          "character": "aarav",
+          "text": "Kya?! Yeh mera poora naam kaise jaanti hai? Meera, bhaago train mein!"
+        },
+        {
+          "character": "meera",
+          "text": "Ruk Aarav! Poora suno! Woh kuch aur keh rahi hai!"
+        }
+      ]
+    },
+    {
+      "id": "part_04",
+      "part_number": 4,
+      "title": "Station Master ka Kamra",
+      "summary": "Char-charate hue darwaze ke peeche milta hai ek rahasyamayi buzurg Station Master—jiski aawaz se hi poore kamre mein thand bhar jaati hai.",
+      "asset_path": "audio/part_04.mp3",
+      "duration_ms": 130200,
+      "characters": [
+        "narrator",
+        "station_master",
+        "aarav",
+        "meera"
+      ],
+      "waveform": [
+        0.912,
+        1.0,
+        0.889,
+        0.738,
+        0.88,
+        0.544,
+        0.991,
+        0.878,
+        0.884,
+        0.615,
+        0.597,
+        0.648,
+        0.649,
+        0.52,
+        0.888,
+        0.681,
+        0.641,
+        0.894,
+        0.649,
+        0.734,
+        0.829,
+        0.794,
+        0.59,
+        0.482,
+        0.466,
+        0.621,
+        0.78,
+        0.551,
+        0.753,
+        0.895,
+        0.559,
+        0.494,
+        0.905,
+        0.447,
+        0.708,
+        0.86,
+        0.651,
+        0.68,
+        0.686,
+        0.617,
+        0.799,
+        0.352,
+        0.502,
+        0.196
+      ],
+      "preview_lines": [
+        {
+          "character": "narrator",
+          "text": "Lakdi ka darwaza charchara kar khula. Andar purani files aur geeli mitti ki gandh thi."
+        },
+        {
+          "character": "narrator",
+          "text": "Mez ke peeche ek boodha aadmi baitha tha—purani khaki vardi, mota chashma."
+        },
+        {
+          "character": "station_master",
+          "text": "Aa gaye Aarav... aa gayi Meera. Maine kaha tha na... tum dono zaroor aaoge."
+        },
+        {
+          "character": "aarav",
+          "text": "Kaun ho aap? Humare naam kaise pata hain? Yeh kaun sa station hai?"
+        }
+      ]
+    },
+    {
+      "id": "part_05",
+      "part_number": 5,
+      "title": "1998 ka Ticket",
+      "summary": "Counter par milta hai ek purana, peela gatte ka railway ticket—stamped 14 July 1998. Aur uspar jo seat number likhe hain, woh unhi ke hain.",
+      "asset_path": "audio/part_05.mp3",
+      "duration_ms": 154824,
+      "characters": [
+        "narrator",
+        "meera",
+        "aarav",
+        "station_master"
+      ],
+      "waveform": [
+        0.774,
+        0.936,
+        0.842,
+        0.907,
+        0.879,
+        0.528,
+        0.728,
+        0.594,
+        0.792,
+        0.481,
+        0.637,
+        0.597,
+        0.83,
+        0.684,
+        0.684,
+        0.823,
+        0.519,
+        0.748,
+        0.681,
+        0.583,
+        0.646,
+        0.72,
+        0.635,
+        0.623,
+        0.713,
+        1.0,
+        0.612,
+        0.724,
+        0.383,
+        0.712,
+        0.745,
+        0.612,
+        0.81,
+        0.842,
+        0.67,
+        0.851,
+        0.8,
+        0.32,
+        0.349,
+        0.825,
+        0.722,
+        0.515,
+        0.484,
+        0.255
+      ],
+      "preview_lines": [
+        {
+          "character": "narrator",
+          "text": "Meera ne counter se woh purana gatte ka ticket uthaya. Syahi abhi bhi saaf thi."
+        },
+        {
+          "character": "meera",
+          "text": "Aarav... tareekh padho! 14 July 1998. Kaalipur Junction se Bhopal. Time: 2:15 AM!"
+        },
+        {
+          "character": "aarav",
+          "text": "Yeh kaise ho sakta hai? Coach B2, berth 21, 22, 23? Yeh to humari seatein hain!"
+        },
+        {
+          "character": "meera",
+          "text": "Neeche R. Deshmukh likha hai... aur table ke neeche humari train ka chart hai!"
+        }
+      ]
+    },
+    {
+      "id": "part_06",
+      "part_number": 6,
+      "title": "Band Ghadi",
+      "summary": "Deewar ki ghadi aur Aarav-Meera ke phone... sab theek 2:15 AM par ruk jaate hain. Aur Station Master kholta hai sabse bada raaz.",
+      "asset_path": "audio/part_06.mp3",
+      "duration_ms": 128568,
+      "characters": [
+        "narrator",
+        "aarav",
+        "meera",
+        "station_master"
+      ],
+      "waveform": [
+        0.925,
+        0.777,
+        0.565,
+        0.747,
+        0.731,
+        1.0,
+        0.723,
+        0.716,
+        0.699,
+        0.673,
+        0.697,
+        0.577,
+        0.759,
+        0.515,
+        0.676,
+        0.496,
+        0.805,
+        0.524,
+        0.773,
+        0.742,
+        0.76,
+        0.482,
+        0.657,
+        0.646,
+        0.699,
+        0.602,
+        0.513,
+        0.501,
+        0.924,
+        0.401,
+        0.856,
+        0.712,
+        0.742,
+        0.26,
+        0.538,
+        0.859,
+        0.75,
+        0.808,
+        0.699,
+        0.368,
+        0.731,
+        0.479,
+        0.595,
+        0.326
+      ],
+      "preview_lines": [
+        {
+          "character": "narrator",
+          "text": "Tik... tik... tak. Aur phir khamoshi. Ghadi theek 2:15 AM par jam gayi."
+        },
+        {
+          "character": "aarav",
+          "text": "Meera! Mera phone dekho! Achanak 2:15 par freeze ho gaya!"
+        },
+        {
+          "character": "meera",
+          "text": "Meri smartwatch bhi ruk gayi! Bahar baarish ki aawaz tak dheemi ho gayi hai!"
+        },
+        {
+          "character": "station_master",
+          "text": "Jab waqt kisi galti ko sudharne ke liye rukta hai... to ghadiyan tham jaati hain."
+        }
+      ]
+    },
+    {
+      "id": "part_07",
+      "part_number": 7,
+      "title": "Chautha Musafir",
+      "summary": "Darwaza khulta hai aur kohre se nikalta hai Raghav—jo khud ko Coach B2 ka passenger batata hai. Par Meera ek aisi cheez pakad leti hai jo sab badal deti hai.",
+      "asset_path": "audio/part_07.mp3",
+      "duration_ms": 131592,
+      "characters": [
+        "narrator",
+        "raghav",
+        "aarav",
+        "meera",
+        "station_master"
+      ],
+      "waveform": [
+        0.955,
+        1.0,
+        0.726,
+        0.86,
+        0.593,
+        0.72,
+        0.451,
+        0.837,
+        0.601,
+        0.935,
+        0.618,
+        0.771,
+        0.579,
+        0.936,
+        0.619,
+        0.707,
+        0.632,
+        0.783,
+        0.629,
+        0.683,
+        0.626,
+        0.747,
+        0.723,
+        0.784,
+        0.548,
+        0.715,
+        0.715,
+        0.664,
+        0.783,
+        0.678,
+        0.758,
+        0.812,
+        0.893,
+        0.738,
+        0.615,
+        0.32,
+        0.356,
+        0.81,
+        0.712,
+        0.763,
+        0.688,
+        0.334,
+        0.455,
+        0.457
+      ],
+      "preview_lines": [
+        {
+          "character": "narrator",
+          "text": "Kohre se nikal kar ek lamba aadmi aaya—Coach B2, berth 23 wala!"
+        },
+        {
+          "character": "raghav",
+          "text": "Sorry to interrupt. Loudspeaker par mera naam bhi suna. Kya ho raha hai yahan?"
+        },
+        {
+          "character": "aarav",
+          "text": "Arey aap Raghav ho na? Thank God koi aur bhi jaaga!"
+        },
+        {
+          "character": "meera",
+          "text": "Ek minute Aarav! Door raho usse. Iske coat ko dhyan se dekho!"
+        }
+      ]
+    },
+    {
+      "id": "part_08",
+      "part_number": 8,
+      "title": "Andheri Puliya",
+      "summary": "Band station ka asli sach khulta hai: 4 km aage Andheri Puliya phir se tooti hui hai, aur 2:15 AM ka automatic signal khulte hi train neeche gir jaayegi!",
+      "asset_path": "audio/part_08.mp3",
+      "duration_ms": 115344,
+      "characters": [
+        "meera",
+        "raghav",
+        "aarav",
+        "station_master",
+        "narrator"
+      ],
+      "waveform": [
+        1.0,
+        0.941,
+        0.911,
+        0.683,
+        0.981,
+        0.681,
+        0.741,
+        0.779,
+        0.706,
+        0.798,
+        0.561,
+        0.785,
+        0.647,
+        0.698,
+        0.701,
+        0.851,
+        0.793,
+        0.614,
+        0.755,
+        0.6,
+        0.72,
+        0.558,
+        0.709,
+        0.81,
+        0.585,
+        0.754,
+        0.656,
+        0.694,
+        0.51,
+        0.581,
+        0.727,
+        0.674,
+        0.792,
+        0.576,
+        0.639,
+        0.565,
+        0.558,
+        0.748,
+        0.61,
+        0.58,
+        0.76,
+        0.372,
+        0.55,
+        0.214
+      ],
+      "preview_lines": [
+        {
+          "character": "meera",
+          "text": "Matlab aap dono... sab un 900 yatriyon ko bachane ke liye yahan hain?"
+        },
+        {
+          "character": "raghav",
+          "text": "Aage Andheri Puliya par pahaad khisak raha hai!"
+        },
+        {
+          "character": "aarav",
+          "text": "To phir driver ko bolo! Gaadi peeche le lo!"
+        },
+        {
+          "character": "station_master",
+          "text": "Saare cable toot chuke hain. Auto-signal green hote hi train tooti puliya par jaayegi!"
+        }
+      ]
+    },
+    {
+      "id": "part_09",
+      "part_number": 9,
+      "title": "Aakhiri Ghanti",
+      "summary": "Aakhiri bell bajti hai! Aarav, Meera aur Raghav baarish mein bhaag kar bhaari lever kheenchte hain—aur train chalne se pehle coach ki taraf daud lagate hain!",
+      "asset_path": "audio/part_09.mp3",
+      "duration_ms": 144984,
+      "characters": [
+        "announcement",
+        "narrator",
+        "aarav",
+        "meera",
+        "raghav"
+      ],
+      "waveform": [
+        0.817,
+        0.849,
+        0.803,
+        0.846,
+        0.786,
+        0.85,
+        0.437,
+        0.959,
+        0.962,
+        0.898,
+        0.795,
+        0.789,
+        0.88,
+        0.688,
+        0.699,
+        0.765,
+        0.658,
+        0.807,
+        0.554,
+        0.8,
+        0.858,
+        0.907,
+        0.507,
+        0.57,
+        0.808,
+        0.873,
+        0.645,
+        0.653,
+        0.767,
+        0.725,
+        0.794,
+        0.53,
+        0.454,
+        0.856,
+        0.902,
+        1.0,
+        0.827,
+        0.553,
+        0.615,
+        0.618,
+        0.614,
+        0.615,
+        0.533,
+        0.433
+      ],
+      "preview_lines": [
+        {
+          "character": "announcement",
+          "text": "Antim chetavni. Express 12904 prasthan ke liye taiyar hai."
+        },
+        {
+          "character": "narrator",
+          "text": "Teeno baarish cheerte hue jung khaaye lever box tak daude!"
+        },
+        {
+          "character": "aarav",
+          "text": "Chabi lag gayi! Ek, do, teen... zor lagao!"
+        },
+        {
+          "character": "meera",
+          "text": "Atak raha hai! Raghav, thoda aur neeche se dhakka do!"
+        }
+      ]
+    },
+    {
+      "id": "part_10",
+      "part_number": 10,
+      "title": "Agla Stop",
+      "summary": "Subah ki halki roshni mein phone par network laut aata hai—aur ek breaking news notification saara sach badal kar rakh deta hai.",
+      "asset_path": "audio/part_10.mp3",
+      "duration_ms": 159456,
+      "characters": [
+        "narrator",
+        "aarav",
+        "meera",
+        "station_master",
+        "announcement"
+      ],
+      "waveform": [
+        0.947,
+        0.998,
+        1.0,
+        0.977,
+        0.987,
+        0.887,
+        0.892,
+        0.992,
+        0.602,
+        0.858,
+        0.771,
+        0.69,
+        0.634,
+        0.882,
+        0.717,
+        0.714,
+        0.833,
+        0.582,
+        0.667,
+        0.682,
+        0.71,
+        0.629,
+        0.643,
+        0.801,
+        0.78,
+        0.676,
+        0.799,
+        0.808,
+        0.749,
+        0.667,
+        0.741,
+        0.566,
+        0.585,
+        0.47,
+        0.597,
+        0.472,
+        0.737,
+        0.722,
+        0.749,
+        0.834,
+        0.549,
+        0.424,
+        0.465,
+        0.289
+      ],
+      "preview_lines": [
+        {
+          "character": "narrator",
+          "text": "Train surakshit loop line par daud rahi thi. Aarav aur Meera ki saansein tez thin."
+        },
+        {
+          "character": "aarav",
+          "text": "Meera! Network aa gaya! Time 2:16 hai! Yeh breaking news padho!"
+        },
+        {
+          "character": "meera",
+          "text": "Breaking News: Kaalipur ka purana station to 10 saal pehle hi toda ja chuka tha!"
+        },
+        {
+          "character": "aarav",
+          "text": "10 saal pehle? To phir hum kahan se wapas aaye hain?"
+        }
+      ]
+    }
+  ]
+}

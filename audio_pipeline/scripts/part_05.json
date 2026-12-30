@@ -1,0 +1,79 @@
+{
+  "part_number": 5,
+  "id": "part_05",
+  "title": "1998 ka Ticket",
+  "summary": "Counter par milta hai ek purana, peela gatte ka railway ticket—stamped 14 July 1998. Aur uspar jo seat number likhe hain, woh unhi ke hain.",
+  "intro_sfx": ["station_bell"],
+  "outro_sfx": ["heartbeat", "thunder"],
+  "ambient_beds": [
+    {"name": "rain", "volume": 0.16},
+    {"name": "clock_tick", "volume": 0.22},
+    {"name": "tension_pulse", "volume": 0.20}
+  ],
+  "lines": [
+    {
+      "id": "line_001",
+      "character": "narrator",
+      "tts_text": "मीरा ने काँपते हाथों से काउंटर पर पड़ा वो पुराना गत्ते का टिकट उठाया। बारिश की बूंदें उसके किनारों को धुँधला कर चुकी थीं, लेकिन स्याही अभी भी साफ़ थी।",
+      "display_text": "Meera ne counter se woh purana gatte ka ticket uthaya. Syahi abhi bhi saaf thi.",
+      "pause_after_ms": 650
+    },
+    {
+      "id": "line_002",
+      "character": "meera",
+      "tts_text": "आरव... यहाँ आओ। इसकी तारीख़ पढ़ो। चौदह जुलाई... उन्नीस सौ अट्ठानवे। कालीपुर जंक्शन से भोपाल। समय... दो बजकर पंद्रह मिनट!",
+      "display_text": "Aarav... tareekh padho! 14 July 1998. Kaalipur Junction se Bhopal. Time: 2:15 AM!",
+      "pause_after_ms": 800
+    },
+    {
+      "id": "line_003",
+      "character": "aarav",
+      "tts_text": "ये... ये कैसे हो सकता है? कोच नंबर देखो मीरा! बी-टू... बर्थ इक्कीस, बाईस, और तेईस? ये तो हमारी सीटें हैं!",
+      "display_text": "Yeh kaise ho sakta hai? Coach B2, berth 21, 22, 23? Yeh to humari seatein hain!",
+      "pause_after_ms": 650
+    },
+    {
+      "id": "line_004",
+      "character": "meera",
+      "tts_text": "नीचे कुछ और भी लिखा है... आर देशमुख। और... एक सेकंड! आपकी टेबल के नीचे से क्या गिर रहा है? ये तो हमारी ट्रेन का आज रात का रिज़र्वेशन चार्ट है!",
+      "display_text": "Neeche R. Deshmukh likha hai... aur table ke neeche humari train ka chart hai!",
+      "pause_after_ms": 700
+    },
+    {
+      "id": "line_005",
+      "character": "aarav",
+      "tts_text": "अरे हाँ! उसपर बारिश का पानी लगा है... मतलब आपने बाहर कोच से ये चार्ट फाड़कर हमारे नाम पढ़े? फिर ये ड्रामा क्यों?",
+      "display_text": "Aapne bahar coach se chart phaadkar naam padhe? Phir yeh drama kyun?",
+      "pause_after_ms": 600
+    },
+    {
+      "id": "line_006",
+      "character": "station_master",
+      "tts_text": "हाँ आरव... चार्ट मैंने ही निकाला था। क्योंकि अगर सिर्फ़ घंटी बजाता, तो कोई नीचे नहीं उतरता। और मैं अकेला, मेरी बूढ़ी टांगों से, उस लीवर बॉक्स तक नहीं पहुँच सकता।",
+      "display_text": "Haan chart maine nikala. Bina naam liye koi nahi utarta. Aur main akela lever tak nahi ja sakta.",
+      "pause_after_ms": 850
+    },
+    {
+      "id": "line_007",
+      "character": "meera",
+      "tts_text": "लेकिन... तो फिर उन्नीस सौ अट्ठानवे का ये टिकट और आर देशमुख का नाम? ये इत्तेफ़ाक नहीं हो सकता।",
+      "display_text": "Lekin 1998 ka ticket aur R. Deshmukh ka naam? Yeh ittefaq nahi ho sakta.",
+      "pause_after_ms": 650
+    },
+    {
+      "id": "line_008",
+      "character": "station_master",
+      "tts_text": "अट्ठानवे की रात... उसी तूफ़ान में मेरा असिस्टेंट राघव देशमुख मुझे छोड़कर भागा था। और आज रात की ट्रेन में, ठीक तेईस नंबर सीट पर... उसका नाम फिर से छपा है।",
+      "display_text": "1998 mein mera assistant Raghav mujhe chhodkar bhaaga tha. Aaj uska naam phir seat 23 par hai.",
+      "pause_after_ms": 900
+    },
+    {
+      "id": "line_009",
+      "character": "narrator",
+      "sfx_before": "thunder",
+      "tts_text": "तभी दीवार पर टँगी बड़ी लकड़ी की घड़ी... तेज़ आवाज़ के साथ धीमी पड़ने लगी।",
+      "display_text": "Tabhi deewar par tangi badi ghadi dheemi padne lagi...",
+      "pause_after_ms": 1000
+    }
+  ]
+}

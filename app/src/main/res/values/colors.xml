@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_obsidian">#0D1622</color>
+    <color name="bg_crimson_dusk">#261319</color>
+    <color name="accent_cyan">#69C9D0</color>
+    <color name="accent_coral">#FF7A59</color>
+    <color name="badge_crimson">#C0393B</color>
+    <color name="icon_bg">#111D2B</color>
+</resources>

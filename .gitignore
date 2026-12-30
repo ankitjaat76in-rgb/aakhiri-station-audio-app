@@ -1,0 +1,16 @@
+# Gradle & Android build artifacts
+.gradle/
+build/
+app/build/
+local.properties
+*.iml
+.idea/
+.DS_Store
+*.apk
+*.aab
+captures/
+
+# Audio synthesis temp cache (final MP3s in app/src/main/assets/audio/ can stay committed!)
+audio_pipeline/.cache/
+__pycache__/
+*.pyc

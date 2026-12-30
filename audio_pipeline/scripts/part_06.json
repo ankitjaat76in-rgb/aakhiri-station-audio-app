@@ -1,0 +1,79 @@
+{
+  "part_number": 6,
+  "id": "part_06",
+  "title": "Band Ghadi",
+  "summary": "Deewar ki ghadi aur Aarav-Meera ke phone... sab theek 2:15 AM par ruk jaate hain. Aur Station Master kholta hai sabse bada raaz.",
+  "intro_sfx": ["clock_stop"],
+  "outro_sfx": ["heartbeat", "footsteps"],
+  "ambient_beds": [
+    {"name": "rain", "volume": 0.14},
+    {"name": "suspense_drone", "volume": 0.26}
+  ],
+  "lines": [
+    {
+      "id": "line_001",
+      "character": "narrator",
+      "sfx_before": "clock_stop",
+      "tts_text": "टिक... टिक... टक। और फिर... ख़ामोशी। दीवार पर लगी पीतल की घड़ी ठीक दो बजकर पंद्रह मिनट पर जम गई।",
+      "display_text": "Tik... tik... tak. Aur phir khamoshi. Ghadi theek 2:15 AM par jam gayi.",
+      "pause_after_ms": 850
+    },
+    {
+      "id": "line_002",
+      "character": "aarav",
+      "tts_text": "मीरा! मेरा फ़ोन देखो! अभी तो दो बजकर बारह थे... अचानक दो पंद्रह पर freeze हो गया! न स्क्रीन चल रही है, न सेकंड बढ़ रहे हैं!",
+      "display_text": "Meera! Mera phone dekho! Achanak 2:15 par freeze ho gaya!",
+      "pause_after_ms": 550
+    },
+    {
+      "id": "line_003",
+      "character": "meera",
+      "tts_text": "मेरी स्मार्टवॉच भी रुक गई। ये... ये कैसे मुमकिन है? बाहर बारिश की आवाज़ तक धीमी हो गई है!",
+      "display_text": "Meri smartwatch bhi ruk gayi! Bahar baarish ki aawaz tak dheemi ho gayi hai!",
+      "pause_after_ms": 600
+    },
+    {
+      "id": "line_004",
+      "character": "station_master",
+      "tts_text": "जब वक़्त किसी ग़लती को सुधारने के लिए रुकता है... तो घड़ियाँ थम जाती हैं, बेटी। दो बजकर पंद्रह मिनट पर ही अट्ठानवे की गाड़ी अंधेरी पुलिया पर पहुँची थी।",
+      "display_text": "Jab waqt kisi galti ko sudharne ke liye rukta hai... to ghadiyan tham jaati hain.",
+      "pause_after_ms": 850
+    },
+    {
+      "id": "line_005",
+      "character": "aarav",
+      "tts_text": "मतलब... क्या हुआ था उस रात? हमें साफ़-साफ़ बताइए!",
+      "display_text": "Matlab kya hua tha us raat? Humein saaf-saaf bataiye!",
+      "pause_after_ms": 500
+    },
+    {
+      "id": "line_006",
+      "character": "station_master",
+      "tts_text": "पुलिया की नींव बादल फटने से धँस चुकी थी। मैंने लालटेन दिखाकर सिग्नल रोका था... लेकिन पटरी का डायवर्ज़न लीवर अटक गया था।",
+      "display_text": "Puliya ki neev dhans chuki thi. Patari ka diversion lever atak gaya tha.",
+      "pause_after_ms": 750
+    },
+    {
+      "id": "line_007",
+      "character": "station_master",
+      "tts_text": "अगर दो बजकर पंद्रह पर किसी ने वो लीवर खींच दिया होता, तो आज मुझे ये बूढ़ा इंतज़ार नहीं करना पड़ता।",
+      "display_text": "Agar kisi ne woh lever kheench diya hota, to aaj yeh intezar na karna padta.",
+      "pause_after_ms": 800
+    },
+    {
+      "id": "line_008",
+      "character": "narrator",
+      "sfx_before": "footsteps",
+      "tts_text": "तभी... कमरे के ठीक बाहर, भीगी कंकरी पर तेज़ कदमों की आवाज़ थम गई। दरवाज़े की दरार से एक लंबी परछाई अंदर झाँक रही थी।",
+      "display_text": "Tabhi darwaze ke theek bahar geeli kankari par kadmon ki aawaz tham gayi.",
+      "pause_after_ms": 750
+    },
+    {
+      "id": "line_009",
+      "character": "meera",
+      "tts_text": "शशश... चुप रहो! कोई दरवाज़े के बाहर खड़ा है!",
+      "display_text": "Shhh... chup raho! Koi darwaze ke bahar khada hai!",
+      "pause_after_ms": 950
+    }
+  ]
+}

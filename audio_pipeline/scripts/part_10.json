@@ -1,0 +1,79 @@
+{
+  "part_number": 10,
+  "id": "part_10",
+  "title": "Agla Stop",
+  "summary": "Subah ki halki roshni mein phone par network laut aata hai—aur ek breaking news notification saara sach badal kar rakh deta hai.",
+  "intro_sfx": ["train_chug"],
+  "outro_sfx": ["station_bell"],
+  "ambient_beds": [
+    {"name": "train_chug", "volume": 0.24},
+    {"name": "suspense_drone", "volume": 0.14}
+  ],
+  "lines": [
+    {
+      "id": "line_001",
+      "character": "narrator",
+      "tts_text": "ट्रेन पूरी रफ़्तार से सुरक्षित लूप लाइन पर दौड़ रही थी। कोच बी-टू के अंदर सन्नाटा था... लेकिन आरव और मीरा की साँसें अभी भी तेज़ थीं।",
+      "display_text": "Train surakshit loop line par daud rahi thi. Aarav aur Meera ki saansein tez thin.",
+      "pause_after_ms": 650
+    },
+    {
+      "id": "line_002",
+      "character": "aarav",
+      "tts_text": "मीरा... वो देखो। मेरे फ़ोन पर नेटवर्क आ गया! और टाइम... टाइम दो बजकर सोलह मिनट दिखा रहा है! एक सेकंड... ये नोटिफिकेशन पढ़ो!",
+      "display_text": "Meera! Network aa gaya! Time 2:16 hai! Yeh breaking news padho!",
+      "pause_after_ms": 600
+    },
+    {
+      "id": "line_003",
+      "character": "meera",
+      "tts_text": "ब्रेकिंग न्यूज़: भारी बारिश में अंधेरी पुलिया ढही। लेकिन एक्सप्रेस बारह नौ शून्य चार सुरक्षित लूप लाइन से निकली। रेलवे के मुताबिक़, कालीपुर का पुराना स्टेशन तो दस साल पहले ही तोड़ा जा चुका था!",
+      "display_text": "Breaking News: Kaalipur ka purana station to 10 saal pehle hi toda ja chuka tha!",
+      "pause_after_ms": 850
+    },
+    {
+      "id": "line_004",
+      "character": "aarav",
+      "tts_text": "दस... दस साल पहले? तो फिर... हम अभी कहाँ से वापस आए हैं? वो स्टेशन मास्टर... वो राघव...",
+      "display_text": "10 saal pehle? To phir hum kahan se wapas aaye hain?",
+      "pause_after_ms": 650
+    },
+    {
+      "id": "line_005",
+      "character": "meera",
+      "tts_text": "आरव... नीचे देखो। अपनी हथेली खोलो।",
+      "display_text": "Aarav... neeche dekho. Apni hatheli kholo.",
+      "pause_after_ms": 600
+    },
+    {
+      "id": "line_006",
+      "character": "narrator",
+      "tts_text": "आरव की हथेली पर अब भी चौदह जुलाई उन्नीस सौ अट्ठानवे का वो सूखा गत्ते का टिकट रखा था। और ठीक सामने, खाली बर्थ तेईस के तकिये पर... चमक रही थी एक भारी पीतल की सिग्नल चाबी।",
+      "display_text": "Hatheli par 1998 ka ticket tha... aur berth 23 par chamak rahi thi peetal ki signal chabi.",
+      "pause_after_ms": 950
+    },
+    {
+      "id": "line_007",
+      "character": "station_master",
+      "tts_text": "तुम दोनों ने वो पूरा कर दिया, जो मैं अट्ठाईस साल से नहीं कर पाया था। अब जाकर सुकून से सफ़र करो, बच्चों।",
+      "display_text": "Tum dono ne woh poora kar diya jo main 28 saal se nahi kar paaya. Ab sukoon se safar karo.",
+      "pause_after_ms": 950
+    },
+    {
+      "id": "line_008",
+      "character": "announcement",
+      "sfx_before": "pa_chime",
+      "tts_text": "कृपया ध्यान दें। अगला स्टेशन... भोपाल जंक्शन। आपका सफ़र... अब सुरक्षित है।",
+      "display_text": "Kripya dhyan dein. Agla station... Bhopal Junction. Aapka safar surakshit hai.",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "line_009",
+      "character": "narrator",
+      "sfx_after": "station_bell",
+      "tts_text": "यह थी हमारी दस हिस्सों की कहानी... डेमो वन: आख़िरी स्टेशन। सुनते रहिए, क्योंकि हर रात... कहीं न कहीं, कोई ट्रेन एक गुमनाम सिग्नल पर रुकती है।",
+      "display_text": "Yeh thi Demo 1: Aakhiri Station. Agli kahani mein phir milenge...",
+      "pause_after_ms": 1200
+    }
+  ]
+}

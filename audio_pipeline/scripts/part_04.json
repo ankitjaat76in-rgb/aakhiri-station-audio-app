@@ -1,0 +1,79 @@
+{
+  "part_number": 4,
+  "id": "part_04",
+  "title": "Station Master ka Kamra",
+  "summary": "Char-charate hue darwaze ke peeche milta hai ek rahasyamayi buzurg Station Master—jiski aawaz se hi poore kamre mein thand bhar jaati hai.",
+  "intro_sfx": ["door_creak"],
+  "outro_sfx": ["thunder"],
+  "ambient_beds": [
+    {"name": "rain", "volume": 0.18},
+    {"name": "clock_tick", "volume": 0.24},
+    {"name": "suspense_drone", "volume": 0.22}
+  ],
+  "lines": [
+    {
+      "id": "line_001",
+      "character": "narrator",
+      "sfx_before": "door_creak",
+      "tts_text": "लकड़ी का भारी दरवाज़ा एक लंबी चरचराहट के साथ खुला। अंदर पुरानी फ़ाइलों, भीगी मिट्टी और बुझती हुई अगरबत्ती जैसी गंध फैली थी।",
+      "display_text": "Lakdi ka darwaza charchara kar khula. Andar purani files aur geeli mitti ki gandh thi.",
+      "pause_after_ms": 650
+    },
+    {
+      "id": "line_002",
+      "character": "narrator",
+      "tts_text": "मेज़ के पीछे एक दुबला, बूढ़ा आदमी बैठा था। पुरानी खाकी वर्दी, आँखों पर मोटा चश्मा... और चेहरे पर ऐसा ठहराव, मानो वक़्त उसे छूना भूल गया हो।",
+      "display_text": "Mez ke peeche ek boodha aadmi baitha tha—purani khaki vardi, mota chashma.",
+      "pause_after_ms": 750
+    },
+    {
+      "id": "line_003",
+      "character": "station_master",
+      "tts_text": "आ गए आरव... आ गई मीरा। मैंने कहा था ना... तुम दोनों ज़रूर आओगे।",
+      "display_text": "Aa gaye Aarav... aa gayi Meera. Maine kaha tha na... tum dono zaroor aaoge.",
+      "pause_after_ms": 850
+    },
+    {
+      "id": "line_004",
+      "character": "aarav",
+      "tts_text": "कौन हो आप? और आपको हमारे नाम कैसे पता हैं? बोलिए... ये कौन सा स्टेशन है?",
+      "display_text": "Kaun ho aap? Humare naam kaise pata hain? Yeh kaun sa station hai?",
+      "pause_after_ms": 500
+    },
+    {
+      "id": "line_005",
+      "character": "station_master",
+      "tts_text": "नाम का क्या करोगे बेटा... इसे लोग कालीपुर जंक्शन कहते थे। आज बस आख़िरी स्टेशन है। और ट्रेन... ट्रेन मैंने रोकी है।",
+      "display_text": "Ise log Kaalipur Junction kehte the. Aur train... train maine roki hai.",
+      "pause_after_ms": 800
+    },
+    {
+      "id": "line_006",
+      "character": "meera",
+      "tts_text": "आपने रोकी है? क्यों? आगे तो सीधा भोपाल का मेन लाइन है!",
+      "display_text": "Aapne roki hai? Kyun? Aage to seedha Bhopal main line hai!",
+      "pause_after_ms": 550
+    },
+    {
+      "id": "line_007",
+      "character": "station_master",
+      "tts_text": "मेन लाइन... नहीं बेटी। आगे चार किलोमीटर पर अंधेरी पुलिया है। और आज रात, अट्ठाईस साल बाद... वही बारिश फिर से लौटी है।",
+      "display_text": "Main line nahi beti. Aage chaar kilometer par Andheri Puliya hai. Wahi baarish phir lauti hai.",
+      "pause_after_ms": 900
+    },
+    {
+      "id": "line_008",
+      "character": "aarav",
+      "tts_text": "अट्ठाईस साल बाद? क्या बकवास कर रहे हो... चलो मीरा, ये आदमी पागल है!",
+      "display_text": "28 saal baad? Chalo Meera, yeh aadmi pagal hai!",
+      "pause_after_ms": 500
+    },
+    {
+      "id": "line_009",
+      "character": "station_master",
+      "tts_text": "जाने से पहले... ज़रा काउंटर पर रखा वो पीला टिकट देख लो। फिर तय करना... कौन पागल है, और कौन ज़िंदा बचेगा।",
+      "display_text": "Jaane se pehle counter par rakha woh peela ticket dekh lo. Phir tay karna.",
+      "pause_after_ms": 1100
+    }
+  ]
+}

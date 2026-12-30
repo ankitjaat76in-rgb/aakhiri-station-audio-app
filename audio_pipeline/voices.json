@@ -1,0 +1,130 @@
+{
+  "series_id": "demo_1_aakhiri_station",
+  "title": "Demo 1: Aakhiri Station",
+  "hindi_title": "आख़िरी स्टेशन",
+  "genre": "Mystery & Suspense",
+  "language": "Hindi / Hinglish",
+  "override_dir": "audio_pipeline/overrides",
+  "output_dir": "app/src/main/assets/audio",
+  "audio_format": {
+    "codec": "libmp3lame",
+    "bitrate": "64k",
+    "sample_rate": 24000,
+    "channels": 1
+  },
+  "mix_settings": {
+    "voice_volume": 1.0,
+    "ambient_bed_volume": 0.24,
+    "bgm_volume": 0.20,
+    "sfx_cue_volume": 0.36,
+    "duck_ratio": 5.0,
+    "duck_threshold": 0.035,
+    "duck_attack_ms": 40,
+    "duck_release_ms": 380,
+    "target_lufs": -16.0
+  },
+  "characters": {
+    "narrator": {
+      "display_name": "Narrator",
+      "label": "Narrator (Male)",
+      "role": "Deep, calm, suspenseful storyteller",
+      "color": "#59C3C3",
+      "provider": "edge_tts",
+      "voice": "hi-IN-MadhurNeural",
+      "pitch": "-8Hz",
+      "rate": "-10%",
+      "volume": "+4%",
+      "ffmpeg_fx": "equalizer=f=130:width_type=o:width=1.5:g=3.0,equalizer=f=3200:width_type=o:width=1.5:g=1.5,aecho=0.8:0.88:28:0.10",
+      "external_hooks": {
+        "elevenlabs_voice_id": "",
+        "sarvam_speaker": "",
+        "cartesia_voice_id": ""
+      }
+    },
+    "aarav": {
+      "display_name": "Aarav",
+      "label": "Aarav (Male)",
+      "role": "Young, curious, slightly nervous passenger",
+      "color": "#FF8C66",
+      "provider": "edge_tts",
+      "voice": "hi-IN-MadhurNeural",
+      "pitch": "+5Hz",
+      "rate": "+5%",
+      "volume": "+2%",
+      "ffmpeg_fx": "equalizer=f=220:width_type=o:width=1.2:g=-1.5,equalizer=f=2600:width_type=o:width=1.4:g=2.0",
+      "external_hooks": {
+        "elevenlabs_voice_id": "",
+        "sarvam_speaker": "",
+        "cartesia_voice_id": ""
+      }
+    },
+    "meera": {
+      "display_name": "Meera",
+      "label": "Meera (Female)",
+      "role": "Sharp, brave, calm under pressure",
+      "color": "#E5A4CB",
+      "provider": "edge_tts",
+      "voice": "hi-IN-SwaraNeural",
+      "pitch": "+0Hz",
+      "rate": "+0%",
+      "volume": "+3%",
+      "ffmpeg_fx": "equalizer=f=240:width_type=o:width=1.2:g=1.0,equalizer=f=3600:width_type=o:width=1.5:g=1.8",
+      "external_hooks": {
+        "elevenlabs_voice_id": "",
+        "sarvam_speaker": "",
+        "cartesia_voice_id": ""
+      }
+    },
+    "station_master": {
+      "display_name": "Station Master",
+      "label": "Station Master (Old Male)",
+      "role": "Raspy, eerie, slow-paced mystery figure",
+      "color": "#F6B93B",
+      "provider": "edge_tts",
+      "voice": "hi-IN-MadhurNeural",
+      "pitch": "-18Hz",
+      "rate": "-20%",
+      "volume": "+5%",
+      "ffmpeg_fx": "highpass=f=85,equalizer=f=110:width_type=o:width=1.2:g=4.5,equalizer=f=1100:width_type=o:width=1.0:g=2.5,lowpass=f=4200,aecho=0.8:0.85:70|135:0.22|0.14",
+      "external_hooks": {
+        "elevenlabs_voice_id": "",
+        "sarvam_speaker": "",
+        "cartesia_voice_id": ""
+      }
+    },
+    "announcement": {
+      "display_name": "Announcement",
+      "label": "PA Announcement (Eerie Female)",
+      "role": "Echoing Indian railway loudspeaker voice",
+      "color": "#9B8AF0",
+      "provider": "edge_tts",
+      "voice": "hi-IN-SwaraNeural",
+      "pitch": "-4Hz",
+      "rate": "-15%",
+      "volume": "+4%",
+      "ffmpeg_fx": "highpass=f=380,lowpass=f=2800,equalizer=f=1450:width_type=o:width=1.1:g=5.0,acrusher=level_in=1.1:level_out=0.95:bits=11:mode=log:aa=1,aecho=0.8:0.9:190|380|580:0.35|0.22|0.12",
+      "external_hooks": {
+        "elevenlabs_voice_id": "",
+        "sarvam_speaker": "",
+        "cartesia_voice_id": ""
+      }
+    },
+    "raghav": {
+      "display_name": "Raghav",
+      "label": "Raghav (Co-Passenger)",
+      "role": "Mysterious fourth passenger from Coach B2",
+      "color": "#74B9FF",
+      "provider": "edge_tts",
+      "voice": "hi-IN-MadhurNeural",
+      "pitch": "-12Hz",
+      "rate": "-3%",
+      "volume": "+3%",
+      "ffmpeg_fx": "equalizer=f=180:width_type=o:width=1.2:g=2.0,equalizer=f=1900:width_type=o:width=1.3:g=2.2,highpass=f=100,aecho=0.8:0.82:42:0.12",
+      "external_hooks": {
+        "elevenlabs_voice_id": "",
+        "sarvam_speaker": "",
+        "cartesia_voice_id": ""
+      }
+    }
+  }
+}
